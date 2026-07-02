@@ -2,7 +2,14 @@
 
 ## 当前阶段
 
-当前阶段只创建项目文档和 Codex skills，不创建 Android 工程，不写 Kotlin、Compose、Gradle 或 AndroidManifest 代码。
+当前阶段已经创建一个 Android Kotlin + Jetpack Compose mock MVP 工程。工程只做本地 mock，不接真实 AI 后端，不实现真实上传接口，不默认保存原图。
+
+当前 mock 行为：
+
+- 点击“拍照看看”后直接进入 mock 分析结果页。
+- 点击“上传截图/照片”后直接进入 mock 分析结果页。
+- 历史记录只保存本次运行中的文字分析结果。
+- 不调用相机、相册、网络或后台服务。
 
 ## 第一版必须包含
 
